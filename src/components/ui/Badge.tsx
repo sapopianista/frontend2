@@ -2,7 +2,7 @@ import React from 'react'
 
 type BadgeVariant = 'success' | 'warning' | 'danger' | 'neutral'
 
-export function Badge({
+export default function Badge({
   variant = 'neutral',
   children,
 }: {
